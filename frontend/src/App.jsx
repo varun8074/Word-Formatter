@@ -40,7 +40,7 @@ function App() {
 
   const formData = new FormData();
   formData.append("file", file);
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.Backend_API_URL;
 
   try {
     const response = await fetch(`${API_URL}/inp/upload`, {

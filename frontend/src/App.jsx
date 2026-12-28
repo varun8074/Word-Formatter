@@ -40,15 +40,13 @@ function App() {
 
   const formData = new FormData();
   formData.append("file", file);
+  const API_URL = import.meta.env.VITE_API_URL;
 
   try {
-    const response = await fetch(
-      "http://localhost:8000/inp/upload",
-      {
-        method: "POST",
-        body: formData
-      }
-    );
+    const response = await fetch(`${API_URL}/inp/upload`, {
+    method: "POST",
+    body: formData
+});
 
     // Handle backend errors
     if (!response.ok) {

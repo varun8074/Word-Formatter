@@ -43,7 +43,7 @@ function App() {
 
   try {
     const response = await fetch(
-      "http://localhost:8000/inp/upload",
+      "/api/upload",
       {
         method: "POST",
         body: formData

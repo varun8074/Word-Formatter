@@ -18,7 +18,7 @@ DOCX_MEDIA_TYPE = (
 
 
 @router.post(
-    "/upload",
+    "/api/upload",
     summary="Format and download a manuscript",
     description=(
         "Upload a Microsoft Word (.docx) manuscript. "

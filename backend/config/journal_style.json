@@ -1,0 +1,56 @@
+{
+  "journal_name": "Journal of Safe and Sustainable Transportation",
+  "journal_short_name": "JSST",
+  "font_name": "Times New Roman",
+  "page": {
+    "size": "A4",
+    "margin_top": 1,
+    "margin_bottom": 1,
+    "margin_left": 1,
+    "margin_right": 1
+  },
+  "title": {
+    "font_size": 16,
+    "bold": true,
+    "alignment": "center"
+  },
+  "author": {
+    "font_size": 12,
+    "bold": true
+  },
+  "abstract": {
+    "font_size": 10
+  },
+  "keywords": {
+    "font_size": 10
+  },
+  "heading_1": {
+    "font_size": 14,
+    "bold": true
+  },
+  "heading_2": {
+    "font_size": 12,
+    "bold": true
+  },
+  "heading_3": {
+    "font_size": 11,
+    "bold": true
+  },
+  "body": {
+    "font_size": 11,
+    "line_spacing": 1.5,
+    "alignment": "justify"
+  },
+  "table": {
+    "font_size": 10
+  },
+  "figure": {
+    "alignment": "center"
+  },
+  "caption": {
+    "font_size": 10
+  },
+  "references": {
+    "font_size": 11
+  }
+}

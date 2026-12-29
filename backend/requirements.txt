@@ -1,7 +1,9 @@
 annotated-doc==0.0.7
 annotated-types==0.9.0
 anyio==4.16.0
+babel==2.19.0
 click==8.5.1
+docxcompose==2.2.0
 fastapi==0.169.1
 h11==0.16.0
 idna==3.22

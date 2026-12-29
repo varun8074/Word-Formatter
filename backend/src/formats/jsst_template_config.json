@@ -1,0 +1,142 @@
+{
+  "template_name": "JSST Manuscript Template",
+  "version": "1.0",
+  "page_setup": {
+    "size": "A4",
+    "width_inches": 8.27,
+    "height_inches": 11.69,
+    "margins_inches": {
+      "top": 0.95,
+      "bottom": 0.95,
+      "left": 1.0,
+      "right": 1.0
+    },
+    "header_distance_inches": 0.5,
+    "footer_distance_inches": 0.5
+  },
+  "typography": {
+    "font_family": "Times New Roman",
+    "body_size_pt": 11,
+    "body_alignment": "justify",
+    "line_spacing": 1.5,
+    "title_size_pt": 16,
+    "title_bold": true,
+    "main_heading_size_pt": 12,
+    "main_heading_bold": true,
+    "subheading_bold": true,
+    "author_affiliation_size_pt": 9.5,
+    "article_type_size_pt": 10
+  },
+  "title": {
+    "max_words": 20,
+    "case": "title_case"
+  },
+  "article_types": [
+    "Original Research Article",
+    "Review Article",
+    "Short Communication",
+    "Case Study",
+    "Policy & Practice Perspective",
+    "Technical / Data Note"
+  ],
+  "abstract": {
+    "min_words": 200,
+    "max_words": 300,
+    "citations_allowed": false,
+    "undefined_acronyms_allowed": false
+  },
+  "keywords": {
+    "min_count": 4,
+    "max_count": 6,
+    "separator": ";"
+  },
+  "research_highlights": {
+    "min_count": 3,
+    "max_count": 5,
+    "max_characters_including_spaces": 85,
+    "format": "bullets"
+  },
+  "sections": [
+    "Introduction",
+    "Literature Review",
+    "Methods",
+    "Results",
+    "Discussion",
+    "Conclusions",
+    "Mandatory Editorial & Ethical Declarations",
+    "References"
+  ],
+  "heading_format": {
+    "main_numbered": true,
+    "subheading_numbering": "3.1",
+    "main_space_before_pt": 14,
+    "main_space_after_pt": 5,
+    "subheading_space_before_pt": 10,
+    "subheading_space_after_pt": 4
+  },
+  "citations": {
+    "style": "APA 7th",
+    "system": "author-year"
+  },
+  "references": {
+    "style": "APA 7th",
+    "order": "alphabetical",
+    "hanging_indent_inches": 0.5,
+    "active_doi_when_available": true
+  },
+  "tables": {
+    "editable": true,
+    "format": "three-line",
+    "caption_position": "above",
+    "caption_prefix": "Table",
+    "sequential_numbering": true,
+    "notes_position": "below"
+  },
+  "figures": {
+    "min_dpi": 300,
+    "formats": [
+      "TIFF",
+      "PNG",
+      "EPS",
+      "SVG"
+    ],
+    "caption_position": "below",
+    "caption_prefix": "Figure",
+    "sequential_numbering": true
+  },
+  "equations": {
+    "numbering": "consecutive",
+    "number_alignment": "right"
+  },
+  "declarations": [
+    "CRediT Authorship Contribution Statement",
+    "Declaration of Competing Interest",
+    "Funding",
+    "Data Availability Statement",
+    "Ethical Approval & Informed Consent",
+    "Declaration of Generative AI Use",
+    "Acknowledgments"
+  ],
+  "double_blind": {
+    "separate_title_page": true,
+    "anonymized_main_manuscript": true
+  },
+  "remove_before_submission": [
+    "instructional callout boxes",
+    "author pre-submission checklist"
+  ],
+  "header": {
+    "text": "Journal of Safe and Sustainable Transportation (JSST) | Manuscript Template",
+    "alignment": "right"
+  },
+  "footer": {
+    "text": "Journal of Safe and Sustainable Transportation",
+    "alignment": "center",
+    "page_number": true
+  },
+  "notes": [
+    "Body size and font follow template instructions; some elements inherit styles.",
+    "Subheading size is not explicitly specified; template uses bold text.",
+    "Page margins reflect actual document settings, not a general 1-inch top/bottom rule."
+  ]
+}

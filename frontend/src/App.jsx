@@ -3,7 +3,6 @@ import "./App.css";
 import { Analytics } from '@vercel/analytics/react';
 
 function App() {
-  <Analytics />
   const [file, setFile] = useState(null);
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
@@ -219,7 +218,7 @@ function App() {
       <footer className="footer">
         © Journal of Safe and Sustainable Transportation
       </footer>
-
+      <Analytics />
     </div>
   );
 }
